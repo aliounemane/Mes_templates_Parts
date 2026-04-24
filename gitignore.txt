@@ -1,0 +1,31 @@
+# Ignore WordPress core
+/wp-admin/
+/wp-includes/
+/wp-content/plugins/
+/wp-content/uploads/
+/wp-content/cache/
+/wp-content/upgrade/
+
+# Ignore all themes
+/wp-content/themes/*
+
+# Except your child theme
+!/wp-content/themes/astra-child/
+
+# Ignore config file
+wp-config.php
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Node (si tu utilises npm plus tard)
+node_modules/
+
+# Ignore tous sauf ce thème enfant
+*
+!/style.css
+!/functions.php
+
+# Logs
+*.log

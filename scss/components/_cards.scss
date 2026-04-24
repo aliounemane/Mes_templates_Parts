@@ -1,0 +1,12 @@
+
+@use '../abstracts/variables' as *;
+.card{
+padding:40px;
+background:white;
+border-radius:$radius;
+transition:$transition;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}

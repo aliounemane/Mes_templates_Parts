@@ -1,0 +1,79 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(12px);
+
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+}
+
+/* 🔥 FIX : éviter que le contenu passe sous le header */
+body {
+  padding-top: 80px;
+}
+
+/* LOGO */
+.logo a {
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+/* MENU */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu li {
+  list-style: none;
+}
+
+.nav-menu a {
+  color: rgb(37, 24, 212);
+  text-decoration: none;
+  position: relative;
+  display: inline-block;
+}
+
+/* CTA bouton */
+.btn {
+  padding: 10px 20px;
+  background: #ff6a00;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+  .menu {
+    display: none; /* on ajoutera burger plus tard */
+  }
+
+  .header-inner {
+    height: 70px;
+  }
+
+  body {
+    padding-top: 70px;
+  }
+}
